@@ -1,16 +1,16 @@
 # Simple Java HTTP Server
 
 A minimal HTTP server written in Java using `ServerSocket`.
-It listens on port **8080** and responds with the current date.
+It listens on port **8080** and responds with the current date and time.
 
-## 🚀 Features
+## Features
 
 * Basic HTTP/1.1 response handling
 * Uses Java `ServerSocket` and `Socket`
 * Returns the current server time
 * Lightweight and easy to understand (good for learning networking fundamentals)
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 src/
@@ -18,7 +18,7 @@ src/
      └── SimpleHttpServer.java
 ```
 
-## ⚙️ How It Works
+## How It Works
 
 1. The server starts on port `8080`
 2. It waits for client connections
@@ -27,7 +27,7 @@ src/
    * Sends back an HTTP response
    * Displays the request headers in the console
 
-## 🧪 How to Run
+## How to Run
 
 ### Using Eclipse
 
@@ -46,14 +46,14 @@ javac server/SimpleHttpServer.java
 java server.SimpleHttpServer
 ```
 
-## ⚠️ Notes
+## Notes
 
 * This is a basic implementation (not production-ready)
 * No request parsing or routing
 * Handles one request at a time
 * Intended for learning purposes
 
-## 🛠️ Possible Improvements
+## Possible Improvements
 
 * Handle multiple clients (multithreading)
 * Parse HTTP methods (GET, POST)
@@ -61,13 +61,10 @@ java server.SimpleHttpServer
 * Add proper headers (Content-Type, Content-Length)
 * Improve error handling
 
-## 🧠 Learning Concepts
+## Learning Concepts
 
 * Networking in Java
 * TCP sockets
 * HTTP protocol basics
 * Input/Output streams
 
-## 📜 License
-
-This project is open-source and free to use.
